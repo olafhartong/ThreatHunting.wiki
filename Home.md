@@ -2,7 +2,7 @@ Welcome to the ThreatHunting wiki!
 
 The app has the following structure;
 
-### [Overview](https://github.com/olafhartong/ThreatHunting/wiki/Overview)
+### [Trigger Overview](https://github.com/olafhartong/ThreatHunting/wiki/Overview)
 ### Drilldowns
 - [MITRE ATT&CK](https://github.com/olafhartong/ThreatHunting/wiki/MITRE-ATT&CK)
 - [Computer Drilldown](https://github.com/olafhartong/ThreatHunting/wiki/Computer-Drilldown)
