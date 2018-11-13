@@ -13,7 +13,7 @@ The app has the following structure;
 - [Sysmon Events](./Sysmon-Events)
 - Lateral Movement Indicators
 - PowerShell Events
-- Newly observed hashes
+- [Newly observed hashes](./Newly-observed-hashes)
 ### Whitelists
 - Process Create whitelist editor
 - Network whitelist editor
