@@ -24,4 +24,4 @@ The app has the following structure;
 - Pipe Created whitelist editor
 - WMI whitelist editor
 ### About
-### Search
+### [Search](https://github.com/olafhartong/ThreatHunting/wiki/Search)
