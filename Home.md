@@ -6,7 +6,7 @@ The app has the following structure;
 ### Drilldowns
 - [MITRE ATT&CK](https://github.com/olafhartong/ThreatHunting/wiki/MITRE-ATT&CK)
 - [Computer Drilldown](https://github.com/olafhartong/ThreatHunting/wiki/Computer-Drilldown)
-- Network Connection Drilldown
+- [Network Connection Drilldown](./Network-Connection-Drilldown)
 - ParentProcess GUID Drilldown
 - Process GUID Drilldown
 ### Hunting Indicators
