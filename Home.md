@@ -10,7 +10,7 @@ The app has the following structure;
 - ParentProcess GUID Drilldown
 - Process GUID Drilldown
 ### Hunting Indicators
-- Sysmon Events
+- [Sysmon Events](./Sysmon-Events)
 - Lateral Movement Indicators
 - PowerShell Events
 - Newly observed hashes
