@@ -23,5 +23,5 @@ The app has the following structure;
 - Image Load whitelist editor
 - Pipe Created whitelist editor
 - WMI whitelist editor
-### About
+### [About](./About)
 ### [Search](./Search)
