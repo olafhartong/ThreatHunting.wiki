@@ -2,10 +2,10 @@ Welcome to the ThreatHunting wiki!
 
 The app has the following structure;
 
-### [Trigger Overview](https://github.com/olafhartong/ThreatHunting/wiki/Trigger-Overview)
+### [Trigger Overview](./Trigger-Overview)
 ### Drilldowns
-- [MITRE ATT&CK](https://github.com/olafhartong/ThreatHunting/wiki/MITRE-ATT&CK)
-- [Computer Drilldown](https://github.com/olafhartong/ThreatHunting/wiki/Computer-Drilldown)
+- [MITRE ATT&CK](./MITRE-ATT&CK)
+- [Computer Drilldown](./Computer-Drilldown)
 - [Network Connection Drilldown](./Network-Connection-Drilldown)
 - ParentProcess GUID Drilldown
 - Process GUID Drilldown
@@ -24,4 +24,4 @@ The app has the following structure;
 - Pipe Created whitelist editor
 - WMI whitelist editor
 ### About
-### [Search](https://github.com/olafhartong/ThreatHunting/wiki/Search)
+### [Search](./Search)
