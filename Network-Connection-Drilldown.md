@@ -7,7 +7,7 @@ This page provides an overview of all indicators for the searched machine within
 * Below that there is a Punchcard graph depicting all ATT&CK technique indicators per hour. The larger the dot, the more indicators were detected that moment. 
 This makes it easy to detect time based patterns and can help in determining whether a process is malicious or benign.
 * Below is a table with all network connection triggers related to the searched IP address(es) that are stored in the threathunting summary index within the search timeframe.
-* On the bottom there is a panel with all related raw events. Once unfolded there are several [workflow actions]() for certain fields.
+* On the bottom there is a panel with all related raw events. Once unfolded there are several [workflow actions](https://github.com/olafhartong/ThreatHunting/wiki/Workflow-Actions) for the fields.
 
 ### Interaction
 Like the ATT&CK overview, all fields per line are clickable and have specific drilldown actions most are equal for all event types but there are a few specific ones.
