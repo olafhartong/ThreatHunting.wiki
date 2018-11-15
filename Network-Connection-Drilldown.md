@@ -4,12 +4,12 @@
 This page provides an overview of all indicators for the searched machine within the specified timeframe. Default this is set to the last 24 hours, but can be changed to whatever is preferred.
 
 ### Page Build-up
-* On the top left there is a force directed graph depicting all network connections. This will show all hosts communicated to. 
-* Next to that there is a Sankey diagram which also displays the hosts communicated to. The bigger the flow, the more connections were recorded.
-* Below that there is a Punchcard graph depicting all ATT&CK technique indicators per hour. The larger the dot, the more indicators were detected that moment. 
+1. On the top left there is a force directed graph depicting all network connections. This will show all hosts communicated to. 
+1. Next to that there is a Sankey diagram which also displays the hosts communicated to. The bigger the flow, the more connections were recorded.
+1. Below that there is a Punchcard graph depicting all ATT&CK technique indicators per hour. The larger the dot, the more indicators were detected that moment. 
 This makes it easy to detect time based patterns and can help in determining whether a process is malicious or benign.
-* Below is a table with all network connection triggers related to the searched IP address(es) that are stored in the threathunting summary index within the search timeframe.
-* On the bottom there is a panel with all related raw events. Once unfolded there are several [workflow actions](https://github.com/olafhartong/ThreatHunting/wiki/Workflow-Actions) for the fields.
+1. Below is a table with all network connection triggers related to the searched IP address(es) that are stored in the threathunting summary index within the search timeframe.
+1. On the bottom there is a panel with all related raw events. Once unfolded there are several [workflow actions](https://github.com/olafhartong/ThreatHunting/wiki/Workflow-Actions) for the fields.
 
 ### Interaction
 Like the ATT&CK overview, all fields per line are clickable and have specific drilldown actions most are equal for all event types but there are a few specific ones.
