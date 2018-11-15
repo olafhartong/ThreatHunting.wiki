@@ -7,8 +7,8 @@ The app has the following structure;
 - [MITRE ATT&CK](./MITRE-ATT&CK)
 - [Computer Drilldown](./Computer-Drilldown)
 - [Network Connection Drilldown](./Network-Connection-Drilldown)
-- ParentProcess GUID Drilldown
-- Process GUID Drilldown
+- [ParentProcess GUID Drilldown](./ParentProcess-GUID-Drilldown)
+- [Process GUID Drilldown](./Process-GUID-Drilldown)
 ### Hunting Indicators
 - [Sysmon Events](./Sysmon-Events)
 - Lateral Movement Indicators
