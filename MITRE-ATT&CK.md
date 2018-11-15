@@ -1,3 +1,5 @@
+![](https://github.com/olafhartong/SA-Threat-Hunting/blob/master/screenshots/attack.png?raw=true)
+
 ### Description
 The MITRE ATT&CK page will display all indicators detected depending on the active filters on top within the set timeframe.
 
