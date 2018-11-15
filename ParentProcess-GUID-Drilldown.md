@@ -17,7 +17,7 @@ This page provides an overview of all indicators related to the GUID of the Pare
 * Pipe Connected
 * WMI
 
-1. At the bottom there is a panel with all related raw events. Once unfolded there are several [workflow actions](https://github.com/olafhartong/ThreatHunting/wiki/Workflow-Actions) for the fields.
+4. At the bottom there is a panel with all related raw events. Once unfolded there are several [workflow actions](https://github.com/olafhartong/ThreatHunting/wiki/Workflow-Actions) for the fields.
 
 
 ### Interaction
