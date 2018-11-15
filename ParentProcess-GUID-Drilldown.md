@@ -1,4 +1,4 @@
-![](https://github.com/olafhartong/SA-Threat-Hunting/blob/master/screenshots/parentprocessguid?raw=true)
+![](https://github.com/olafhartong/SA-Threat-Hunting/blob/master/screenshots/parentprocessguid.png?raw=true)
 
 ### Description
 This page provides an overview of all indicators related to the GUID of the Parent Process within the specified timeframe. Default this is set to the last 24 hours, but can be changed to whatever is preferred.
