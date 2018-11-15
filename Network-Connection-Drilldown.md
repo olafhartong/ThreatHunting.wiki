@@ -1,3 +1,5 @@
+![](https://github.com/olafhartong/SA-Threat-Hunting/blob/master/screenshots/network.png?raw=true)
+
 ### Description
 This page provides an overview of all indicators for the searched machine within the specified timeframe. Default this is set to the last 24 hours, but can be changed to whatever is preferred.
 
