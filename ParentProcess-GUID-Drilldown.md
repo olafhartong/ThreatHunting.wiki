@@ -8,14 +8,14 @@ This page provides an overview of all indicators related to the GUID of the Pare
 * Next to that there is a Sankey diagram which displays all child processes as well as a potential parent of the current parent. _(currently I have not figured out how to efficiently generate a full process tree in Splunk)_
 * Below is a dynamic part, equal to the ATT&CK overview, built up per event type, whenever there is a result there will be tables visible for the following event types;
 
-* Process Create
-* Process Access
-* File Create
-* Image Loaded
-* Network Connection
-* Registry Access
-* Pipe Connected
-* WMI
+1. Process Create
+1. Process Access
+1. File Create
+1. Image Loaded
+1. Network Connection
+1. Registry Access
+1. Pipe Connected
+1. WMI
 
 * At the bottom there is a panel with all related raw events. Once unfolded there are several [workflow actions](https://github.com/olafhartong/ThreatHunting/wiki/Workflow-Actions) for the fields.
 
